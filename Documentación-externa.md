@@ -8,3 +8,8 @@ Como parte del desarrollo de un nuevo producto en una organización para la cual
 Mediante una función "event" se implementa una serie de variables que dan lugar a las coordenadas del vehículo, tomando como entrada las teclas de direcciones del teclado que dan lugar al movimiento del vehículo del usuario y que por medio de condiciones se restringe el desplazamiento si este llegase a superar o igualar las dimensiones de la pantalla de juego.  
 
 ### Movimiento de los proyectiles
+Utilizando programación orientada a objetos, una serie de bucles y funciones se determina la cantidad y el movimiento aleatorio de los diferentes proyectiles, que mediante distintas condiciones se logra que los objetos o proyectiles cambien su dirección constantemente al superar o igualar las dimensiones de la pantalla de juego.
+
+## Partes Más Importantes del Proyecto
+
+### 
