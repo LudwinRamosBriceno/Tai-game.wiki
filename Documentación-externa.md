@@ -9,7 +9,7 @@ Mediante una función "event", "def mover1(event)" el cual se implementa como m�
 
 ### Movimiento de los proyectiles
 Utilizando programación orientada a objetos, una serie de bucles y funciones se determina la cantidad y el movimiento aleatorio de los diferentes proyectiles. 
-
+![](https://github.com/LudwinRamosBriceno/Tai-game/blob/main/screenshot%20-%20movimiento%20de%20proyectiles.png)
 que mediante distintas condiciones se logra que los objetos o proyectiles cambien su dirección constantemente al superar o igualar las dimensiones de la pantalla de juego.
 
 ## Partes Más Importantes del Proyecto
