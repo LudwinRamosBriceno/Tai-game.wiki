@@ -22,3 +22,4 @@ Las imágenes anteriores se observa un "entry" donde se recibe como entrada el n
 
 ![](https://github.com/LudwinRamosBriceno/Tai-game/blob/2b7e8439dd017b514812f9fd61e5f2d698832fbb/Screenshot_project/Screenshot_modo%20de%20juego.png)
 
+La imagen anterior se observa la pantalla de juego donde los objetos o proyectiles toman diferentes direcciones aleatorias, por otra parte se utilizan diferentes lienzos con "Canvas" el cual es en este caso utilizado para los diferentes fondos de los niveles y pantallas, "Labels" el cual se utilizan para el muestreo de las variables constantes de la pantalla de juego, como lo son los marcadores de nombre del usuario, tiempo, vida y puntaje.
