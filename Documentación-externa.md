@@ -14,6 +14,8 @@ que mediante distintas condiciones se logra que los objetos o proyectiles cambie
 
 ## Resultados
 
+https://github.com/LudwinRamosBriceno/Tai-game/blob/main/Screenshot_project/Screenshot_panatalla%20principal.png
+
 
 
 
