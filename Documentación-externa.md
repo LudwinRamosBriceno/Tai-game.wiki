@@ -11,6 +11,9 @@ Mediante una función "event", "def mover1(event)" el cual se implementa como m�
 Utilizando programación orientada a objetos, una serie de bucles y funciones se determina la cantidad y el movimiento aleatorio de los diferentes proyectiles, que mediante distintas condiciones se logra que los objetos o proyectiles cambien su dirección constantemente al superar o igualar las dimensiones de la pantalla de juego.
 ![](https://github.com/LudwinRamosBriceno/Tai-game/blob/398ca3010f362cf95ede50fc73452767a335a57b/Assets/screenshot%20-%20movimiento%20de%20proyectiles.png)
 
+### Implementación del algoritmo Quicksort
+Se implementa el algoritmo Quicksort para el ordenamiento de una lista con datos que provienen de un archivo de texto el cual contiene datos de tipo entero y cadena de caracteres, el cual representarían el nombre del usuario que ha jugado y su respectivo puntaje obtenido. Al perder el usuario o ganar en un nivel su nombre y su puntajes se registra en un archivo de texto, que luego este será leído y ordenado utilizando Quicksort, el cual compara los diferentes puntajes y los ordena de forma ascendente, que luego serán mostrados en la pantalla de mejores puntajes.     
+
 ## Resultados
 
 ![](https://github.com/LudwinRamosBriceno/Tai-game/blob/38f1fedd8d61fe188b26e4c66cab4341240ff62f/Screenshot_project/Screenshot_panatalla%20principal.png)
