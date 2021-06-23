@@ -8,9 +8,8 @@ Como parte del desarrollo de un nuevo producto en una organización para la cual
 Mediante una función "event", "def mover1(event)" el cual se implementa como método para poder dar lugar a las entradas del teclado, se utilizan una serie de comandos "coords" que dan como resultado las coordenadas del vehículo, tomando como entrada las teclas de direcciones del teclado "if event.keysym=='Left' " que dan lugar al movimiento del vehículo del usuario tanto en el "eje X" como en el "eje Y" y que por medio de condiciones se restringe el desplazamiento si este llegase a superar o igualar las dimensiones de la pantalla de juego.  
 
 ### Movimiento de los proyectiles
-Utilizando programación orientada a objetos, una serie de bucles y funciones se determina la cantidad y el movimiento aleatorio de los diferentes proyectiles,
+Utilizando programación orientada a objetos, una serie de bucles y funciones se determina la cantidad y el movimiento aleatorio de los diferentes proyectiles, que mediante distintas condiciones se logra que los objetos o proyectiles cambien su dirección constantemente al superar o igualar las dimensiones de la pantalla de juego.
 ![](https://github.com/LudwinRamosBriceno/Tai-game/blob/398ca3010f362cf95ede50fc73452767a335a57b/Assets/screenshot%20-%20movimiento%20de%20proyectiles.png)
-que mediante distintas condiciones se logra que los objetos o proyectiles cambien su dirección constantemente al superar o igualar las dimensiones de la pantalla de juego.
 
 ## Resultados
 
