@@ -23,7 +23,7 @@ Se implementa el algoritmo Quicksort concretamente para el ordenamiento de una l
 
 ![](https://github.com/LudwinRamosBriceno/Tai-game/blob/38f1fedd8d61fe188b26e4c66cab4341240ff62f/Screenshot_project/Screenshot_puntuaci%C3%B3n.png)
 
-Las imágenes anteriores se observa un "entry" donde se recibe como entrada el nombre del usuario, que se muestra en pantalla, que al ser derrotado o haber ganado, su nombre y su puntaje es obtenido mediante un "archivo txt", que en pantalla de mejores puntajes se muestra de forma ordena según el puntaje obtenido en el juego.
+Las imágenes anteriores se observa un "entry" donde se recibe como entrada el nombre del usuario, que se muestra en pantalla, que al ser derrotado o haber ganado, su nombre y su puntaje es obtenido mediante un "archivo txt", que en pantalla de mejores puntajes se muestra de forma ordenada según el puntaje obtenido en el juego.
 
 ![](https://github.com/LudwinRamosBriceno/Tai-game/blob/2b7e8439dd017b514812f9fd61e5f2d698832fbb/Screenshot_project/Screenshot_modo%20de%20juego.png)
 
